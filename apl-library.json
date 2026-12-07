@@ -1,0 +1,20 @@
+{
+  "name": "guessit",
+  "package": "guessit",
+  "version": "1.0.0",
+  "title": "مكتبة guessit — مكتبة guessit للغة APL للغة APL",
+  "description": "مكتبة guessit للغة APL. كلمات عربية للغة APL تلف حزمة guessit.",
+  "entry": "guessit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "guessit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "guessit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-guessit"
+}
