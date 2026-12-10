@@ -3,7 +3,7 @@
  "package": "guessit",
  "version": "1.0.0",
  "title": "مكتبة guessit للغة APL",
- "description": "مكتبة guessit للغة APL. كلمات عربية للغة APL تلف حزمة guessit.",
+ "description": "استنتاج بيانات الأفلام والمسلسلات من أسماء الملفات بأسماء عربية: الأنماط والخصائص.",
  "entry": "guessit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
